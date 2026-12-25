@@ -1,6 +1,7 @@
 ---
 page: 189
 first_line: tumi sarvveśvareśvara, vrajendra-kumāra!
+lastmod: 2024-11-26
 ---
 
 # Goptṛtve Varaṇa, 4

@@ -2,6 +2,7 @@
 page: 399
 no-author: 1
 first_line: atha govardhane
+lastmod: 2024-11-26
 ---
 
 # Śrī Govinda Kuṇḍa Mahātmya

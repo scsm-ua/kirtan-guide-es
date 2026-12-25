@@ -1,6 +1,7 @@
 ---
 page: 301
 first_line: śrī hari-vāsare hari-kīrttana-vidhāna
+lastmod: 2024-11-26
 ---
 
 # Śrī Hari-vāsara-gīti

@@ -1,6 +1,7 @@
 ---
 page: 261
 first_line: jaya śrīla mahārāj charaṇāravinda
+lastmod: 2024-11-26
 ---
 
 # Āchārya-charaṇa-vandana

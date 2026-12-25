@@ -1,6 +1,7 @@
 ---
 page: 191
 first_line: sarvasva tomāra, charaṇe sā̐piyā
+lastmod: 2024-11-26
 ---
 
 # Goptṛtve Varaṇa, 3

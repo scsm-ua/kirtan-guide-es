@@ -1,6 +1,7 @@
 ---
 page: 382
 first_line: yo ’nanto ’nanta-vaktrair niravadhi
+lastmod: 2026-01-01
 ---
 
 # Śrīman-Nityānanda-Dvādaśakam

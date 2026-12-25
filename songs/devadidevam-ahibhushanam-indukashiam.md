@@ -1,6 +1,7 @@
 ---
 page: 400
 first_line: devādidevam
+lastmod: 2024-11-26
 ---
 
 # Gaṅgadhar Sadāśiva Praṇām-Mantram

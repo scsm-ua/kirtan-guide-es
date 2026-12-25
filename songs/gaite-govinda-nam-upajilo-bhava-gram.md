@@ -1,6 +1,7 @@
 ---
 page: 229
 first_line: gāite ‘govinda’-nām, upajilo bhāva grām
+lastmod: 2026-01-01
 ---
 
 # Śrī Śikṣāṣṭakam

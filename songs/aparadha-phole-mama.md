@@ -1,6 +1,7 @@
 ---
 page: 225
 first_line: aparādha-phole mama chitta bhela vajra sama
+lastmod: 2026-01-01
 ---
 
 # Śrī Śikṣāṣṭakam

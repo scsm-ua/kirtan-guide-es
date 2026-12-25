@@ -2,6 +2,7 @@
 page: 28
 author: Śrīla Kṛṣṇa Dās Kavirāj Goswāmī
 first_line: vande ’haṁ śrī-guroḥ
+lastmod: 2024-11-26
 ---
 
 # Vandanā

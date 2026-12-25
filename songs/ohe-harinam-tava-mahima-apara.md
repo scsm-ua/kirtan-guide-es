@@ -1,6 +1,7 @@
 ---
 page: 397
 first_line: ohe harinām tava mahimā
+lastmod: 2026-01-01
 ---
 
 # Śrī Nāmāṣṭakam 7

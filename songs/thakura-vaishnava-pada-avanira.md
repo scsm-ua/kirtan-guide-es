@@ -1,6 +1,7 @@
 ---
 page: 148
 first_line: ṭhākura-vaiṣṇava-pada
+lastmod: 2024-11-26
 ---
 
 # Vaiṣṇava mahima

@@ -1,6 +1,7 @@
 ---
 page: 208
 first_line: durlabha mānava-janma labhiyā saṁsāre
+lastmod: 2024-11-26
 ---
 
 # Nirvedana lakṣaṇa upaladbhi, 4

@@ -1,6 +1,7 @@
 ---
 page: 68
 first_line: ṭhākura vaiṣṇava gaṇa
+lastmod: 2024-11-26
 ---
 
 # Vaiṣṇava-vijñāpti

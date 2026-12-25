@@ -1,6 +1,7 @@
 ---
 page: 371
 first_line: nīte yasmin niśānte nayana-jala-bharaiḥ
+lastmod: 2026-01-01
 ---
 
 # Śrī Śrī Dayita Dās Daśakam

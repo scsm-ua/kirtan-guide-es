@@ -1,6 +1,7 @@
 ---
 page: 408
 first_line: eka-dina śāntipure
+lastmod: 2024-11-26
 ---
 
 # Prasāda-sevāya 2-3

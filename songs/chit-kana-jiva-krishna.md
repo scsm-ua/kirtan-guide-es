@@ -1,6 +1,7 @@
 ---
 page: 413
 first_line: chit-kaṇa jīva kṛṣṇa
+lastmod: 2026-01-01
 ---
 
 # Jīva-gati

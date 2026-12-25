@@ -1,6 +1,7 @@
 ---
 page: 161
 first_line: ki-rūpe pāibo sevā mui durāchāra
+lastmod: 2024-11-26
 ---
 
 # Vaiṣṇava Vijñāpti, 3

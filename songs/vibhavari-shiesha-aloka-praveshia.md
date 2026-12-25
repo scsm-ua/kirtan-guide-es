@@ -1,6 +1,7 @@
 ---
 page: 70
 first_line: vibhāvarī śeṣa, āloka-praveśa
+lastmod: 2024-11-26
 ---
 
 # Vibhāvarī Śeṣa

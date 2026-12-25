@@ -1,6 +1,7 @@
 ---
 page: 202
 first_line: gopīnāth, āmāra upāya nāi
+lastmod: 2024-11-26
 ---
 
 # Nivedana

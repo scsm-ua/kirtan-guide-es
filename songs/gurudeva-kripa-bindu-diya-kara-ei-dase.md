@@ -1,6 +1,7 @@
 ---
 page: 55
 first_line: gurudeva! kṛpā-bindu diyā
+lastmod: 2024-11-26
 ---
 
 # Gurudeva

@@ -1,6 +1,7 @@
 ---
 page: 164
 first_line: mānasa, deha, geha, yo kichhu mora
+lastmod: 2024-11-26
 ---
 
 # Atma Nivedana, 3

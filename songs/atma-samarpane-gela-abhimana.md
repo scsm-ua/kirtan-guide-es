@@ -1,6 +1,7 @@
 ---
 page: 192
 first_line: ātma-samarpaṇe gelā abhimāna
+lastmod: 2024-11-26
 ---
 
 # Ātma-samarpaṇe

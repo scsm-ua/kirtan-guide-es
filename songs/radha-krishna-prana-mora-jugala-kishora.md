@@ -1,6 +1,7 @@
 ---
 page: 249
 first_line: rādhā-kṛṣṇa prāṇa mora jugala-kiśora
+lastmod: 2024-11-26
 ---
 
 # Sakhī-vṛnde Vijñaptiḥ

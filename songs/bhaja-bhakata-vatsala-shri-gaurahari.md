@@ -1,6 +1,7 @@
 ---
 page: 84
 first_line: bhaja bhakata-vatsala śrī-gaurahari
+lastmod: 2026-02-20
 ---
 
 # Śrī Bhoga Ārati Gīti

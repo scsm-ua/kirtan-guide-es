@@ -1,6 +1,7 @@
 ---
 page: 368
 first_line: guror guro me paramo gurus tvaṁ
+lastmod: 2024-11-26
 ---
 
 # Śrī Śrīmad Gaura-Kiśor-namaskāra Daśakam

@@ -1,6 +1,7 @@
 ---
 page: 117
 first_line: dhana mora nityānanda
+lastmod: 2024-11-26
 ---
 
 # Sva-niṣṭha

@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "commits": {
+    "0e7cac25ae0cc0d1c48bea9f11ac7851b159f4e1": {
+      "date": "2026-11-01",
+      "subject": "Refactor schema (#6)",
+      "files": [
+        "songs/dayal-nitai-chaitanya-bole-nach-re.md"
+      ]
+    },
+    "783849de6f0682f12a92b27a645bad9bf7c44779": {
+      "date": "2026-01-01",
+      "subject": "Unify author names (#4)",
+      "files": [
+        "songs/atha-govardhane-ramye-surabhi.md"
+      ]
+    },
+    "7d8763406b2231b0d9e343507eb648d5ae76bebd": {
+      "date": "2026-01-01",
+      "subject": "fixes",
+      "files": [
+        "songs/emona-gauranga-bine-nahi-ara.md"
+      ]
+    },
+    "81c8d47f9655aae96f3e39fe4dc451ade08298c3": {
+      "date": "2026-01-01",
+      "subject": "Update jashomati-nandana-vraja-vara-nagara.md",
+      "files": [
+        "songs/jashomati-nandana-vraja-vara-nagara.md"
+      ]
+    }
+  }
+}

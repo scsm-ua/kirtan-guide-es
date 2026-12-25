@@ -1,6 +1,7 @@
 ---
 page: 238
 first_line: virajār pāre śuddha-paravyoma-dhām
+lastmod: 2024-11-26
 ---
 
 # Śrī Rādhāṣṭaka, 2

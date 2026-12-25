@@ -1,6 +1,7 @@
 ---
 page: 211
 first_line: anya-abhilāsa chāḍi jñāna karma parihari
+lastmod: 2024-11-26
 ---
 
 # Anya-abhilāṣa chāḍi

@@ -1,6 +1,7 @@
 ---
 page: 109
 first_line: sujanārvvuda-rādhita-pāda-yugaṁ
+lastmod: 2026-01-01
 ---
 
 # Śrī Śrīla Prabhupāda-padma Stavakaḥ

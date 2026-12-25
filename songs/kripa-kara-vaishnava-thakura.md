@@ -1,6 +1,7 @@
 ---
 page: 152
 first_line: kṛpa koro’ vaiṣṇava ṭhākura
+lastmod: 2024-11-26
 ---
 
 # Prārthanā Lalasāmayi

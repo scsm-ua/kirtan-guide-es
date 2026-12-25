@@ -1,6 +1,7 @@
 ---
 page: 400
 first_line: samudra sambhavā
+lastmod: 2024-11-26
 ---
 
 # Śrī Govinda Kuṇḍa Māhātmya

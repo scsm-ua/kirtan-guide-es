@@ -1,6 +1,7 @@
 ---
 page: 269
 first_line: bhayabhañjana-jayaśaṁsana-karuṇāyata
+lastmod: 2026-01-01
 ---
 
 # Śrī Dayita Dās Praṇati Pañchakam

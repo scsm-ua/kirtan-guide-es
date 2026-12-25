@@ -1,6 +1,7 @@
 ---
 page: 36
 first_line: jaya gurudeva āchārya nirmala
+lastmod: 2024-11-26
 ---
 
 # Śrī Gurudeva Stuti

@@ -1,6 +1,7 @@
 ---
 page: 401
 first_line: jaya jaya girirājer ārati
+lastmod: 2024-11-26
 ---
 
 # Śrī Govinda Kuṇḍa

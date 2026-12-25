@@ -1,6 +1,7 @@
 ---
 page: 105
 first_line: śrī kṛṣṇa chaitanya prabhu dayā kara more
+lastmod: 2026-11-01
 ---
 
 # Sāvaraṇa-Śrī-Gaura-pāda-padme
