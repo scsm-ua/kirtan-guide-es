@@ -1,6 +1,7 @@
 ---
 page: 231
 first_line: bandhu-gon! śunoho vachana mora
+lastmod: 2026-01-01
 ---
 
 # Śrī Śikṣāṣṭakam

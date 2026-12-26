@@ -1,6 +1,7 @@
 ---
 page: 407
 first_line: āra keno māyā-jāle
+lastmod: 2024-11-26
 ---
 
 # Śreyaḥ Nirṇaya 2

@@ -1,6 +1,7 @@
 ---
 page: 135
 first_line: jadi gaura nā ho’to, tobe ki hoito
+lastmod: 2024-11-26
 ---
 
 # Jadi Gaura nā ho’to

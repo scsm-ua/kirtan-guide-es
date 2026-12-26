@@ -1,6 +1,7 @@
 ---
 page: 404
 first_line: jaya jaya girirājer ārotiko
+lastmod: 2024-11-26
 ---
 
 # Śrī Śrī Girirāj-Govardhan Ārati

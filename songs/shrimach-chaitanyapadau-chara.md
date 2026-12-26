@@ -1,6 +1,7 @@
 ---
 page: 377
 first_line: śrīmach-chaitanyapādau chara-kamalayugau
+lastmod: 2024-11-26
 ---
 
 # Śrīmad Rūpa-pada-rajaḥ Prārthanā Daśakam

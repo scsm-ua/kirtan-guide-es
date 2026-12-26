@@ -1,6 +1,7 @@
 ---
 page: 183
 first_line: hari hari! biphole janama goyāinu
+lastmod: 2024-11-26
 ---
 
 # Iṣṭa-deve Vijñapti

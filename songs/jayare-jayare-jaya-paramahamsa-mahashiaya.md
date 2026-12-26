@@ -1,6 +1,7 @@
 ---
 page: 272
 first_line: jayare jayare jaya paramahaṁsa mahāśaya
+lastmod: 2024-11-26
 ---
 
 # Āchārya vandana

@@ -1,6 +1,7 @@
 ---
 page: 120
 first_line: akrodha paramānda nityānanda rāy
+lastmod: 2024-11-26
 ---
 
 # Akrodha paramānanda

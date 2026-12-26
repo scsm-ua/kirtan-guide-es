@@ -2,6 +2,7 @@
 page: 410
 no-author: 1
 first_line: nava-nīrada-nindita
+lastmod: 2024-11-26
 ---
 
 # Vrajarāja-sutaṣṭakam

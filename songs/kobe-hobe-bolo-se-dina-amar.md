@@ -1,6 +1,7 @@
 ---
 page: 195
 first_line: kabe ha’be bala se dina āmāra
+lastmod: 2024-11-26
 ---
 
 # Vijñapti

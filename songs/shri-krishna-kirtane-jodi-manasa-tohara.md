@@ -1,6 +1,7 @@
 ---
 page: 220
 first_line: śrī-kṛṣṇa-kīrttane jodi mānasa tohāra
+lastmod: 2026-01-01
 ---
 
 # Śrī Śikṣāṣṭakam

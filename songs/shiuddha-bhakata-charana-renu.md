@@ -1,6 +1,7 @@
 ---
 page: 305
 first_line: śuddha bhakata-charaṇa-reṇu
+lastmod: 2024-11-26
 ---
 
 # Śuddha-bhakata

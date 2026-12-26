@@ -1,6 +1,7 @@
 ---
 page: 279
 first_line: pralaya-payodhi-jale dhṛtavān asi vedaṁ
+lastmod: 2024-11-26
 ---
 
 # Śrī Daśāvatār-stotram

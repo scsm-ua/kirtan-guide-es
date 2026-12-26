@@ -1,6 +1,7 @@
 ---
 page: 182
 first_line: gurudeva! baḍa kṛpā kari
+lastmod: 2024-11-26
 ---
 
 # Bhajana-Lālasā, 10

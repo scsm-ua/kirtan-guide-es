@@ -5,6 +5,7 @@ styles:
   verses:
     inline:
       bold: false
+lastmod: 2024-11-30
 ---
 
 # Śrī Śrī Premadhāma-deva-stotram

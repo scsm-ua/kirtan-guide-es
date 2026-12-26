@@ -1,6 +1,7 @@
 ---
 page: 162
 first_line: bhajahū̐ re mana śrī-nanda-nandana
+lastmod: 2026-01-01
 ---
 
 # Bhajahū̐ Re Mana

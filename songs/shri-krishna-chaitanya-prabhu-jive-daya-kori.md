@@ -1,6 +1,7 @@
 ---
 page: 64
 first_line: śrī-kṛṣṇa-chaitanya prabhu jīve dayā kari’
+lastmod: 2024-11-26
 ---
 
 # Maṅgalācharaṇa

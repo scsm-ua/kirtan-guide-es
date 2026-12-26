@@ -1,6 +1,7 @@
 ---
 page: 131
 first_line: avatāra sāra gorā avatāra
+lastmod: 2024-11-26
 ---
 
 # Avatāra Sāra

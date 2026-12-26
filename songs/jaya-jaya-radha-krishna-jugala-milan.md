@@ -1,6 +1,7 @@
 ---
 page: 247
 first_line: jaya jaya rādhā-kṛṣṇa jugala-milan
+lastmod: 2024-11-26
 ---
 
 # Śrī Jugala-ārati

@@ -1,6 +1,7 @@
 ---
 page: 174
 first_line: emana durmati saṁsāra bhitare
+lastmod: 2024-11-26
 ---
 
 # Dainyātmikā

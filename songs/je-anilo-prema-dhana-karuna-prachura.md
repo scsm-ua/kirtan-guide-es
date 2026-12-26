@@ -1,6 +1,7 @@
 ---
 page: 149
 first_line: je ānilo prema-dhana koruṇā prachura
+lastmod: 2024-11-26
 ---
 
 # Viraha-gīti

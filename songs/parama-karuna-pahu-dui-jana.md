@@ -1,6 +1,7 @@
 ---
 page: 121
 first_line: parama karuṇa, pahū̐ dūi jana
+lastmod: 2024-11-26
 ---
 
 # Śrī Śrī Gaura Nityānander Doyā

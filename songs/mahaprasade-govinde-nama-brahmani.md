@@ -2,6 +2,7 @@
 page: 88
 no-author: 1
 first_line: mahāprasāde govinde nāma brahmaṇi vaiṣṇave
+lastmod: 2024-11-26
 ---
 
 # Mahāprāsad

@@ -1,6 +1,7 @@
 ---
 page: 77
 first_line: cheto-darpaṇa-mārjanaṁ
+lastmod: 2026-01-01
 ---
 
 # Śrī Śikṣāṣṭakam

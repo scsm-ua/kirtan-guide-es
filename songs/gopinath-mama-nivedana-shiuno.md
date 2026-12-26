@@ -1,6 +1,7 @@
 ---
 page: 198
 first_line: gopīnāth, mama nivedana śuno
+lastmod: 2024-11-26
 ---
 
 # Nivedana

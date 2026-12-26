@@ -1,6 +1,7 @@
 ---
 page: 230
 first_line: sakhi go kemote dhoribo parāṇ
+lastmod: 2026-01-01
 ---
 
 # Śrī Śikṣāṣṭakam

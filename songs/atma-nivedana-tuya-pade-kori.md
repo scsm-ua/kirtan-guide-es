@@ -1,6 +1,7 @@
 ---
 page: 185
 first_line: ātma-nivedana, tuyā pade kori
+lastmod: 2024-11-26
 ---
 
 # Ātma-nivedana

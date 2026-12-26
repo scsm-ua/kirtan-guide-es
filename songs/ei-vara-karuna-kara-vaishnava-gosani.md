@@ -1,6 +1,7 @@
 ---
 page: 151
 first_line: ei-bāro karuṇā koro vaiṣṇava-gosāi
+lastmod: 2024-11-26
 ---
 
 # Vaiṣṇava Vijñāpti

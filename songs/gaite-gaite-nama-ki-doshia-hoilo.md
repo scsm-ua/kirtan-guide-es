@@ -1,6 +1,7 @@
 ---
 page: 227
 first_line: gāite gāite nāma ki dośā hoilo
+lastmod: 2026-01-01
 ---
 
 # Śrī Śikṣāṣṭakam

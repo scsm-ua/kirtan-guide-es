@@ -1,6 +1,7 @@
 ---
 page: 224
 first_line: anādi karama-phole, poḍi bhavārṇava-jole
+lastmod: 2026-01-01
 ---
 
 # Śrī Śikṣāṣṭakam

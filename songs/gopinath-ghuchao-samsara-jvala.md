@@ -1,6 +1,7 @@
 ---
 page: 200
 first_line: gopīnāth, ghuchāo saṁsāra-jvālā
+lastmod: 2024-11-26
 ---
 
 # Nivedana

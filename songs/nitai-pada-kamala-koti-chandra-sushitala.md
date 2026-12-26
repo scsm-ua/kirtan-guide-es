@@ -1,6 +1,7 @@
 ---
 page: 116
 first_line: nitāi-pada-kamala
+lastmod: 2024-11-26
 ---
 
 # Manaḥ-śikṣā
